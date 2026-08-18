@@ -24,7 +24,7 @@ En caso de aprobar, ya estarás listo para comenzar la carrera. Pasarás a la et
 
 ## Inscripción
 
-La inscripción al Henry Challenge se realiza desde la Admissions Web App: <a href='https://www.admissions.soyhenry.com/' target='_blank'>Challenge</a>
+La inscripción al Henry Challenge se realiza desde la Admissions Web App: <a href='https://www.admissions.soyhenry.com/' target='_blank' rel='noopener noreferrer'>Challenge</a>
 
 <b>¿Qué es la Admissions Web App?</b>
 
@@ -34,7 +34,7 @@ Es una pagina que creamos para poder darles visibilidad sobre el estado de sus p
 
 Cuando comienzan su proceso de admisión y aplican a la carrera, se crea un usuario para ingresar a la misma.
 
-Luego, si quieren volver a ingresar podrán hacerlo <a href='https://www.admissions.soyhenry.com/' target='_blank'>AQUI</a>.
+Luego, si quieren volver a ingresar podrán hacerlo <a href='https://www.admissions.soyhenry.com/' target='_blank' rel='noopener noreferrer'>AQUI</a>.
 
 Quienes comenzaron su proceso de admisión antes de que pusiéramos en producción esta app, ¡no se preocupen! Pueden registrarse ahora por primera vez y, cuando ingresen, ya encontrarán completos todos los pasos que realizaron hasta el momento.
 

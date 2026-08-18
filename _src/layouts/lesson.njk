@@ -86,13 +86,13 @@ favicon: 'https://d31uz8lwfmyn8g.cloudfront.net/Assets/favicon.png'
           </div>
           {% if quizzID %}
             <div class='quizzBox'>
-              <a href='https://quiz.soyhenry.com/evaluation/new/{{quizzID}}' target='blank'>Quizz 📚</a>
+              <a href='https://quiz.soyhenry.com/evaluation/new/{{quizzID}}' target='_blank' rel='noopener noreferrer'>Quizz 📚</a>
             </div>
           {% endif %}
 
           {% if homeworkUrl %}
             <div class='homeworkBox'>
-              <a href={{homeworkUrl}} target='blank'>Homework 📝</a>
+              <a href='{{ homeworkUrl }}' target='_blank' rel='noopener noreferrer'>Homework 📝</a>
             </div>
           {% endif %}
         </div>
@@ -106,7 +106,7 @@ favicon: 'https://d31uz8lwfmyn8g.cloudfront.net/Assets/favicon.png'
 
       {% if feedbackID %}
         <div class="feedback">
-          <a href='https://airtable.com/{{config.airtableFormId}}?prefill_clase={{feedbackID}}' target="_blank">
+          <a href='https://airtable.com/{{config.airtableFormId}}?prefill_clase={{feedbackID}}' target="_blank" rel="noopener noreferrer">
           Dejanos tu feedback!👍
         </a>
         </div>
