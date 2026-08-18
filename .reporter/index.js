@@ -5,22 +5,9 @@ const os = require('os');
 const axios = require('axios');
 const path = require('path');
 
-const WINDOWS = 'Windows_NT';
-const MACOS = 'Darwin';
-const LINUX = 'Linux';
-const USERNAME = os.userInfo().username;
-const WINDOWS_PATH = `C:\\Users\\${USERNAME}\\.gitconfig`;
-const MACOS_PATH = `${os.homedir()}/.gitconfig`;
-const LINUX_PATH = `${os.homedir()}/.gitconfig`;
+const GITCONFIG_PATH = path.join(os.homedir(), '.gitconfig');
 function getGitEmail() {
-  switch (os.type()) {
-    case WINDOWS:
-      return getEmail(WINDOWS_PATH);
-    case MACOS:
-      return getEmail(MACOS_PATH);
-    case LINUX:
-      return getEmail(LINUX_PATH);
-  }
+  return getEmail(GITCONFIG_PATH);
 }
 function searchEmail(str) {
   var re = /(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))/;

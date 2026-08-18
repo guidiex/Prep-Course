@@ -1,0 +1,9 @@
+<div class="topnav" id='myTopnav' >
+        {# Navigation #}
+        {{ collections.all | eleventyNavigation | bootstrapNav({
+            listChildItemClass: "dropdown-menu shadow",
+            activeKey: eleventyNavigation.key,
+            listItemClass: "link",
+            activeListItemClass: "activeLink"
+          }) | safe }}
+      </div>
